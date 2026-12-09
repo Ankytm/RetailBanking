@@ -42,3 +42,9 @@ The UI observes `StateFlow` from ViewModels. The Home and Profile tabs share one
 3. Run the `app` configuration on an emulator or Android device (API 26+).
 4. Ensure the device has internet access for customer information.
 
+## Known limitations
+- Authentication is intentionally mock-only; credentials are hardcoded for this assessment.
+- The session is held in memory and does not survive process death.
+- Account details and balances are local mock data, not retrieved from a bank.
+- Payments and Cards are placeholder screens.
+- JSONPlaceholder is a public demo API; availability and returned data are outside this app's control.
