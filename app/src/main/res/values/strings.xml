@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_back">Welcome back</string>
+    <string name="sign_in_to_access_your_accounts">Sign in to access your accounts</string>
+    <string name="hsbc_bank">HSBC BANK</string>
+    <string name="tag_line">Opening up a world of opportunity</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="demo_txt">Demo: testuser / Password123</string>
+    <string name="home">Home</string>
+    <string name="payments">Payments</string>
+    <string name="cards">Cards</string>
+    <string name="profile">Profile</string>
+    <string name="your_payment_activity_will_appear_here">Your payment activity will appear here.</string>
+    <string name="your_debit_and_credit_cards_will_appear_here">Your debit and credit cards will appear here.</string>
+    <string name="good_day">Good day,</string>
+    <string name="welcome">Welcome</string>
+    <string name="here_s_your_account_overview">Here\'s your account overview</string>
+    <string name="couldn_t_load_customer_details">Couldn\'t load customer details</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="your_accounts">Your accounts</string>
+</resources>
